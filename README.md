@@ -1,9 +1,11 @@
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/night.webp">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/night.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/day.svg">
   <img width="100%" src="./assets/day.webp" alt="澹台枕流 · Unirevora">
 </picture>
+</p>
 
 <p align="center">
   我做数据可视化和交互设计。<br>
@@ -11,23 +13,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Unirevora/QiushuiTreehole"><picture>
-    <source media="(max-width: 600px)" srcset="./assets/qiushui-compact.svg">
-    <img width="49%" src="./assets/qiushui.svg" alt="秋水 · 北大树洞用户脚本 · React / TypeScript">
-  </picture></a>
-  <a href="https://github.com/Unirevora/PingshengGongji"><picture>
-    <source media="(max-width: 600px)" srcset="./assets/tang-compact.svg">
-    <img width="49%" src="./assets/tang.svg" alt="平生功绩 · 唐人仕履地图 · Python / ECharts">
-  </picture></a>
+  <a href="https://github.com/Unirevora/QiushuiTreehole"><picture><source media="(max-width: 600px)" srcset="./assets/qiushui-compact.svg"><img width="49%" src="./assets/qiushui.svg" alt="秋水 · 北大树洞用户脚本 · React / TypeScript"></picture></a>
+  <a href="https://github.com/Unirevora/PingshengGongji"><picture><source media="(max-width: 600px)" srcset="./assets/tang-compact.svg"><img width="49%" src="./assets/tang.svg" alt="平生功绩 · 唐人仕履地图 · Python / ECharts"></picture></a>
   <br>
-  <a href="https://github.com/Unirevora/Octopus"><picture>
-    <source media="(max-width: 600px)" srcset="./assets/octopus-compact.svg">
-    <img width="49%" src="./assets/octopus.svg" alt="深野 · 终端里的体素世界 · Rust / Crossterm">
-  </picture></a>
-  <a href="https://github.com/Unirevora/PKU-TUI"><picture>
-    <source media="(max-width: 600px)" srcset="./assets/pku-compact.svg">
-    <img width="49%" src="./assets/pku.svg" alt="PKU-TUI · 教学网终端客户端 · Rust / Ratatui">
-  </picture></a>
+  <a href="https://github.com/Unirevora/Octopus"><picture><source media="(max-width: 600px)" srcset="./assets/octopus-compact.svg"><img width="49%" src="./assets/octopus.svg" alt="深野 · 终端里的体素世界 · Rust / Crossterm"></picture></a>
+  <a href="https://github.com/Unirevora/PKU-TUI"><picture><source media="(max-width: 600px)" srcset="./assets/pku-compact.svg"><img width="49%" src="./assets/pku.svg" alt="PKU-TUI · 教学网终端客户端 · Rust / Ratatui"></picture></a>
 </p>
 
 <details>
