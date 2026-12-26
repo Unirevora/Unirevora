@@ -54,3 +54,13 @@
 </p>
 
 <p align="center"><sub>上排摄影，下排造城。点图读小记。</sub></p>
+
+<p align="center">
+  <picture><source media="(max-width: 600px)" srcset="./assets/stack-narrow.svg"><img width="89%" src="./assets/stack.svg" alt="技术栈。界面开发用 TypeScript、React、CSS 和 SVG。数据与地图用 Python、SQLite、ECharts 和 Leaflet。终端应用用 Rust、Ratatui 和 Crossterm。构建与测试用 Node.js、Bun、Vite 和 Vitest。"></picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Unirevora?tab=repositories"><picture><source media="(max-width: 600px)" srcset="./assets/github-narrow.svg"><img width="89%" src="./assets/github.svg" alt="GitHub 统计 · 自有公开项目数、近六周个人提交数、活跃天数和每日提交曲线"></picture></a>
+</p>
+
+<p align="center"><sub>默认分支 · 不含主页与 Fork · <a href="https://github.com/Unirevora/Unirevora/actions/workflows/profile-stats.yml">每周更新</a></sub></p>
