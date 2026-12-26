@@ -30,3 +30,27 @@
     <li><a href="https://github.com/Unirevora/PKU-TUI#命令面板与命令行">PKU-TUI</a>　在课表里按下 <kbd>Ctrl</kbd> + <kbd>P</kbd>，能直接做哪些事？</li>
   </ul>
 </details>
+
+<details>
+  <summary>下载与试用</summary>
+  <ul>
+    <li><a href="https://github.com/Unirevora/QiushuiTreehole#安装">秋水</a>　给浏览器装上脚本，登录北大树洞后即可使用。</li>
+    <li><a href="https://github.com/Unirevora/PingshengGongji#从地点查到人物">平生功绩</a>　<a href="https://github.com/Unirevora/PingshengGongji/archive/refs/heads/main.zip">下载 ZIP</a>，解压后打开 <code>index.html</code>，搜「杜甫」看他的行迹。</li>
+    <li><a href="https://github.com/Unirevora/PKU-TUI/releases/latest">PKU-TUI</a>　下载 Windows 版，免登录试用<br><code>.\pku-tui.exe --demo</code></li>
+    <li><a href="https://github.com/Unirevora/Octopus/releases/latest">深野</a>　解压 Windows 版，在终端里走进这片针叶林。</li>
+  </ul>
+  <p align="center"><img src="./assets/forest.svg" width="72%" alt="深野实机画面，同一片针叶林从晨光到暮色再到午夜"></p>
+  <p align="center"><sub><a href="https://github.com/Unirevora/Octopus/blob/main/docs/screenshot-dawn.png">06:00 晨光</a>　·　<a href="https://github.com/Unirevora/Octopus/blob/main/docs/screenshot-sunset.png">18:12 暮色</a>　·　<a href="https://github.com/Unirevora/Octopus/blob/main/docs/screenshot-night.png">00:00 午夜</a></sub></p>
+</details>
+
+<p align="center">
+  <picture><source media="(max-width: 600px)" srcset="./assets/cities-narrow.svg"><img src="./assets/cities.svg" width="89%" alt="取景与造城"></picture>
+</p>
+
+<p align="center">
+  <a href="./notes/shore.md"><picture><source media="(max-width: 600px)" srcset="./assets/shore-narrow.svg"><img width="29%" src="./assets/shore.svg" alt="隔水 · 秦皇岛与素舒，读图文小记"></picture></a>
+  <a href="./notes/roads.md"><picture><source media="(max-width: 600px)" srcset="./assets/roads-narrow.svg"><img width="29%" src="./assets/roads.svg" alt="穿城 · 大连与素舒，读图文小记"></picture></a>
+  <a href="./notes/signs.md"><picture><source media="(max-width: 600px)" srcset="./assets/signs-narrow.svg"><img width="29%" src="./assets/signs.svg" alt="认路 · 上海与璃月，读图文小记"></picture></a>
+</p>
+
+<p align="center"><sub>上排摄影，下排造城。点图读小记。</sub></p>
